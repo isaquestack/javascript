@@ -18,9 +18,12 @@
     <h1>Olá, mundo!</h1> <!-- Isso é um comentário em HTML-->
     <p>Já me livrei da maldição!!</p>
     <script>
-        var n1 = Number(window.prompt('Digite um número:'))
-        var n2 = Number(window.prompt('Digite outro número:'))
-        var s = n1 + n2
+        // Number.ParseInt() para números inteiros
+        // Number.ParseFloat() para números com ponto
+        // Number() O JavaScript decide de acordo com o valor que ele recebeu
+        var n1 = parseFloat(prompt('Digite um número:'))
+        var n2 = parseFloat(prompt('Digite outro número:'))
+        var s = (n1 + n2) / 2
         window.alert(`A soma entre ${n1} e ${n2} é igual a ${s}`)
     </script>
 </body>
