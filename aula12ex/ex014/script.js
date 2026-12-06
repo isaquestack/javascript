@@ -8,7 +8,7 @@ function carregar(){
         // Dia
         img.src = 'manhã.png'
         document.body.style.background = '#f1da92'
-    }else if(hora > 12 && hora < 18 ){
+    }else if(hora >= 12 && hora < 18 ){
         // tardte
         img.src = 'tarde.png'
         document.body.style.background = '#d38e37'

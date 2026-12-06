@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adjetivo Patrio</title>
+</head>
+<body>
+    <h1>Em que País Você Nasceu?</h1>
+    <input type="text" name="txtpais" id="txtpais"> você é:
+    <input type="button" value="Verificar" onclick="verificar()">
+    <div id="res"></div>
+
+    <script>
+        function verificar(){
+            const  pais =  document.querySelector('#txtpais').value.trim().toLowerCase()
+            const res = document.querySelector('#res')
+            if(pais === 'brasil' || pais === 'brazil'){
+                res.innerHTML = 'Brasileiro'
+            }else if(pais === ''){
+                res.innerHTML = 'Por favor, digite o nome de um país.'
+            }else{
+                res.innerHTML = 'Estrangeiro'
+            }
+        }
+    </script>
+</body>
+</html>
