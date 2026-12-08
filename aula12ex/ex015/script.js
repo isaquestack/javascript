@@ -15,26 +15,35 @@ function verificar() {
             gênero = 'Homem'
             if(idade >= 0 && idade  < 10){
                 // Criança
+                img.setAttribute('src', 'menino.png')
             }else if(idade >= 10 && idade < 21){
                 // Jovem
+                img.setAttribute('src', 'joven-h.png')
             }else if(idade >= 21 && idade < 50){
                 // Adulto
+                img.setAttribute('src', 'adulto.png')
             }else{
                 // Idoso
+                img.setAttribute('src', 'idoso.png')
             }
         } else if (fsex[1].checked) {
             gênero = 'Mulher'
              if(idade >= 0 && idade  < 10){
                 // Criança
+                img.setAttribute('src', 'menina.png')
             }else if(idade >= 10 && idade < 21){
                 // Jovem
+                img.setAttribute('src', 'joven-m.png')
             }else if(idade >= 21 && idade < 50){
                 // Adulto
+                img.setAttribute('src', 'adulta')
             }else{
                 // Idoso
+                img.setAttribute('src', 'idosa')
             }
         }
         res.style.textAlign = 'center'
         res.innerHTML = `Detectamos ${gênero} com ${idade} anos`
+        res.appendChild(img)
     }
 }
