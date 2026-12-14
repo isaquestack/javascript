@@ -18,7 +18,7 @@ function verificar() {
                 img.setAttribute('src', 'menino.png')
             }else if(idade >= 10 && idade < 21){
                 // Jovem
-                img.setAttribute('src', 'joven-h.png')
+                img.setAttribute('src', 'jovem-h.png')
             }else if(idade >= 21 && idade < 50){
                 // Adulto
                 img.setAttribute('src', 'adulto.png')
@@ -28,18 +28,18 @@ function verificar() {
             }
         } else if (fsex[1].checked) {
             gênero = 'Mulher'
-             if(idade >= 0 && idade  < 10){
+              if(idade >= 0 && idade  < 10){
                 // Criança
                 img.setAttribute('src', 'menina.png')
-            }else if(idade >= 10 && idade < 21){
+            }else if(idade < 21){
                 // Jovem
-                img.setAttribute('src', 'joven-m.png')
-            }else if(idade >= 21 && idade < 50){
-                // Adulto
-                img.setAttribute('src', 'adulta')
+                img.setAttribute('src', 'jovem-m.png')
+            }else if(idade < 50){
+                // Adulta
+                img.setAttribute('src', 'adulta.png')
             }else{
-                // Idoso
-                img.setAttribute('src', 'idosa')
+                // Idosa
+                img.setAttribute('src', 'idosa.png')
             }
         }
         res.style.textAlign = 'center'
